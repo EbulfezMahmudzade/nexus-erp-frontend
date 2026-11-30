@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  /* --- Brand / Navy (sidebar, primary buttons, active states) --- */
+  --color-navy-950: #0a1638;
+  --color-navy-900: #0d1c46;
+  --color-navy-800: #122552;
+  --color-navy-700: #17306a;
+  --color-navy-600: #1e3c86;
+  --color-navy-500: #2b4ea8;
+  --color-navy-100: #e7ecf9;
+  --color-navy-50: #f3f5fc;
+
+  /* --- Accent (active nav pill, links, focus) --- */
+  --color-accent-600: #2f5fd6;
+  --color-accent-500: #3c6fef;
+  --color-accent-100: #dce6fd;
+
+  /* --- Status --- */
+  --color-success-700: #15803d;
+  --color-success-600: #1a9c4a;
+  --color-success-100: #dcf6e4;
+  --color-danger-700: #b91c1c;
+  --color-danger-600: #e0342f;
+  --color-danger-100: #fbe1e0;
+  --color-warning-700: #a15c00;
+  --color-warning-600: #d98a10;
+  --color-warning-100: #fdf0d6;
+  --color-info-700: #1d4ed8;
+  --color-info-100: #dbe8fe;
+
+  /* --- Neutrals --- */
+  --color-canvas: #eef0f4;
+  --color-surface: #ffffff;
+  --color-border: #e3e6ee;
+  --color-ink-900: #10162b;
+  --color-ink-700: #3a4257;
+  --color-ink-500: #6b7488;
+  --color-ink-300: #a2a9ba;
+
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+
+  --radius-card: 14px;
+  --radius-control: 10px;
+  --radius-pill: 999px;
+}
+
+html {
+  font-family: var(--font-sans);
+  color: var(--color-ink-900);
+}
+
+body {
+  margin: 0;
+  background: var(--color-canvas);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd2e0;
+  border-radius: 8px;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent-500);
+  outline-offset: 2px;
+}
+
+@keyframes shimmer {
+  0% { background-position: -400px 0; }
+  100% { background-position: 400px 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #eef0f4 25%, #e4e7ee 37%, #eef0f4 63%);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
